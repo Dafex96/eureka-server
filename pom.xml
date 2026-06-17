@@ -11,8 +11,8 @@
 	<groupId>cl.duoc</groupId>
 	<artifactId>eureka-server</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>eureka-server</name>
+	<description>Servidor de descubrimiento Eureka</description>
 	<url/>
 	<licenses>
 		<license/>
